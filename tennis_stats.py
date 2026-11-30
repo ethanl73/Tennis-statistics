@@ -32,3 +32,4 @@ losses = [
 print(f"Loaded {len(matches)} matches.")
 print(f"{player} won {len(wins)} matches in this dataset.")
 print(f"{player} lost {len(losses)} matches in this dataset.")
+print("Testing my updated file")

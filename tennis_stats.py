@@ -30,3 +30,12 @@ losses = [
 ]
 print(f"Loaded {len(matches)} matches.")
 print(f"{player} won {len(wins)} matches in this dataset.")
+
+losses = [
+    match
+    for match in matches
+    if match["loser_name"] == player
+]
+
+print(f"{player} lost {len(losses)} matches in this dataset.")
+
